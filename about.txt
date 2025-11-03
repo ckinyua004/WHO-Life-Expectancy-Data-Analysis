@@ -1,0 +1,22 @@
+🌍 1. Life Expectancy & Health Data Explorer
+🎯 Goal
+    Find out which factors influence how long people live and how global life expectancy has changed.
+❓ Questions to Answer
+    Which countries have the highest and lowest life expectancy?
+    How does GDP per capita relate to life expectancy?
+    Does education level or health spending improve lifespan?
+    How has life expectancy changed over time globally and in Kenya?
+    Which regions are catching up or falling behind?
+🧰 Tools & Libraries
+    Pandas → Data cleaning & grouping
+    NumPy → Numeric computations (e.g., averages, correlations)
+    Seaborn & Matplotlib → Visualizations (scatterplots, heatmaps, histograms)
+🧭 How to Approach It
+    Dataset: WHO Life Expectancy Dataset or World Bank’s life expectancy indicators.
+    Clean data: Handle missing values, rename columns.
+    EDA (Exploratory Data Analysis):
+        Use df.describe() for stats.
+        Visualize distributions (sns.histplot) and trends (sns.lineplot).
+    Correlation Analysis:
+        sns.heatmap(df.corr(), annot=True)
+    Insights: Summarize what drives longevity and regional differences.
